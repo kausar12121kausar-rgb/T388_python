@@ -1,0 +1,3 @@
+open in a+ mode
+to check, whether, it can add the data
+hello yukta
